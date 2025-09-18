@@ -1,0 +1,57 @@
+body {
+
+    font-family: 'Roboto', 'Segoe UI', sans-serif; /* Fonte moderna e legível */
+    margin: 0;
+    background-color: #f8f9fa; /* Fundo muito claro */
+
+}
+
+.hero-section{
+    background-color: #343a40;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.hero-cotent{
+    text-align: center;
+    max-width: 700px;
+
+}
+
+.hero-title{
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-top: 0;
+    margin-bottom: 20px;
+
+}
+
+.hero-subtitle{
+    font-size: 1.25rem;
+    font-weight: 300;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    color: #e9ecef;
+}
+
+.hero-button{
+    background-color: #007bff;
+    color: #ffffff;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    padding: 15px 30px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.hero-button:hover {
+
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
